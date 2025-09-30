@@ -1,0 +1,104 @@
+\documentclass{ltjsarticle}
+% 数式
+\usepackage{amsmath}
+% 画像表示
+\usepackage{graphicx}
+\usepackage{svg}
+% 表を使いやすく
+\usepackage{tabularx}
+% 図の場所を強制
+\usepackage{here}
+% URL
+\usepackage{url}
+% ハイパーリンクがつく
+\usepackage{hyperref}
+% 文章を枠で囲う
+\usepackage{ascmac}
+% enumerateのラベルを変更可能に
+\usepackage{enumitem}
+% 外部のファイルからテキストを読み込む
+\usepackage{moreverb}
+% ソースコードの表示用
+\usepackage{listings}
+%ソースコードの表示に関する設定
+\lstset{
+    basicstyle={\ttfamily},
+    identifierstyle={\small},
+    commentstyle={\smallitshape},
+    keywordstyle={\small\bfseries},
+    ndkeywordstyle={\small},
+    stringstyle={\small\ttfamily},
+    frame={tb},
+    breaklines=true,
+    columns=[l]{fullflexible},
+    numbers=left,
+    xrightmargin=0\zw,
+    xleftmargin=3\zw,
+    numberstyle={\scriptsize},
+    stepnumber=1,
+    numbersep=1\zw,
+    lineskip=-0.5ex
+}
+
+\usepackage[super]{cite}
+\renewcommand\citeform[1]{[#1]}
+
+\renewcommand{\lstlistingname}{リスト}
+% 中央揃え(tabularx)
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+% 左揃え(tabularx)
+\newcolumntype{L}{>{\scriptsize\raggedright\arraybackslash}X}
+% 右揃え(tabularx)
+\newcolumntype{R}{>{\scriptsize\raggedleft\arraybackslash}X}
+% 行の中心に配置
+\newcommand{\CenterRow}[2]{
+    \dimen0=\ht\strutbox%
+    \advance\dimen0\dp\strutbox%
+    \multiply\dimen0 by#1%
+    \divide\dimen0 by2%
+    \advance\dimen0 by-.5\normalbaselineskip%
+    \raisebox{-\dimen0}[0pt][0pt]{#2}
+}
+
+% \title{\vspace{-4cm}}タイトル上部詰め
+
+\title{
+    % 学科，学年
+    電子情報システム工学専攻科 \\
+    % 科目名
+    テスト \\
+    % 実験テーマ
+
+}
+\author{
+    熊本高等専門学校 電子情報システム工学専攻科 \\
+    1年 8番 國安柾希
+}
+\date{
+    \today
+}
+\begin{document}
+\maketitle
+
+
+\newpage
+
+
+\section{課題内容}
+
+
+% タイトルは自分で考える
+% 「実験目的」で出したキーワードについて，数式やフローチャート，図や表を利用して詳細な仕組みを説明する．
+
+
+\section{課題結果}
+
+
+
+\section{考察}
+
+
+\begin{thebibliography}{9}
+    % \bibitem{ref1} title, name, (参照日 2024年 月 日)
+\end{thebibliography}
+\end{document}
